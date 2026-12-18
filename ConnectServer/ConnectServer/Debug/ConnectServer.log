@@ -1,0 +1,9 @@
+﻿Compilación iniciada a las 12/8/2023 3:16:37 a. m..
+     1>Proyecto "C:\Users\ProTecno\Desktop\Source ProTecno Update 10\ConnectServer\ConnectServer\ConnectServer.vcxproj" en el nodo 2 (build destinos).
+       El archivo del proyecto contiene ToolsVersion="12.0". Este conjunto de herramientas falta o es desconocido, en cuyo caso es posible que pueda resolver este problema instalando la versión apropiada de MSBuild. También es posible que, por motivos de directiva, se haya exigido a la compilación que use un valor determinado para ToolsVersion. Se tratará el proyecto como si contuviera ToolsVersion="4.0". Para obtener más información, vea http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Platforms\Win32\Microsoft.Cpp.Win32.Targets(511,5): error MSB8008: El conjunto de herramientas de la plataforma especificado (v120) no está instalado o no es válido. Asegúrese de que se ha seleccionado un valor de PlatformToolset admitido.
+     1>Compilación del proyecto terminada "C:\Users\ProTecno\Desktop\Source ProTecno Update 10\ConnectServer\ConnectServer\ConnectServer.vcxproj" (build destinos) -- ERROR.
+
+ERROR al compilar.
+
+Tiempo transcurrido 00:00:00.04

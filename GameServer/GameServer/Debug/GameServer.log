@@ -1,0 +1,830 @@
+﻿Build started 20/12/2022 9:29:41 PM.
+     1>Project "C:\Users\Administrator\Desktop\SRC+Client+Server OKE\Source\GameServer_UP15\GameServer\GameServer.vcxproj" on node 2 (build target(s)).
+       Project file contains ToolsVersion="12.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(299,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+     1>InitializeBuildStatus:
+         Creating "Debug\GameServer.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _MBCS /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"StdAfx.h" /Fp"Debug\GameServer.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _MBCS /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\GameServer.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt ..\..\Util\CCRC32.Cpp ..\..\Util\Math.cpp 380ItemOption.cpp 380ItemType.cpp ArcaBattle.cpp Attack.cpp BattleGround.cpp BattleSoccer.cpp BattleSoccerManager.cpp BBuffPhe.cpp BCustomEdit.cpp BCustomSkinModel.cpp BEventEndLess.cpp BEventThanMa.cpp BHonHoan.cpp BloodCastle.cpp BonusManager.cpp BossGuild.cpp BotAlchemist.cpp BotBuffer.cpp BotOnline.cpp BotStatue.cpp BotStore.cpp BProtect.cpp CannonTower.cpp CashShop.cpp CastleDeep.cpp CastleSiege.cpp CastleSiegeCrown.cpp CastleSiegeCrownSwitch.cpp CastleSiegeSync.cpp CastleSiegeWeapon.cpp CCRC32.cpp ChangeClass.cpp ChaosBox.cpp ChaosCastle.cpp ChienTruongCo.cpp ComboSkill.cpp Command.cpp CommandManager.cpp Connection.cpp CriticalSection.cpp Crywolf.cpp CrywolfAltar.cpp CrywolfObjInfo.cpp CrywolfStateTimeInfo.cpp CrywolfStatue.cpp CrywolfSync.cpp CrywolfUtil.cpp CSProtocol.cpp CTCMini.cpp CustomArena.cpp CustomAttack.cpp CustomBuyVip.cpp CustomCombo.cpp CustomCommandDescription.cpp CustomCuongHoaWing.cpp CustomDeathMessage.cpp CustomEventDrop.cpp CustomEventTime.cpp CustomGHRS.cpp CustomJewel.cpp CustomJewelBank.cpp CustomLuckySpin.cpp CustomMoveEvent.cpp CustomMix.cpp CustomMonster.cpp CustomMonsterSkill.cpp CustomMove.cpp CustomNpcCollector.cpp CustomNpcCommand.cpp CustomNpcMove.cpp CustomNpcQuest.cpp CustomOfflineMode.cpp CustomOnlineLottery.cpp CustomPet.cpp CustomPick.cpp CustomPKFree.cpp CustomQuest.cpp CustomQuiz.cpp CustomRanking.cpp CustomRankUser.cpp CustomStartItem.cpp CustomStartItemDame.cpp CustomStartSetItemDame.cpp CustomStore.cpp CustomTinhNang.cpp CustomTop.cpp CustomVKR.cpp CustomWing.cpp CustomWingMix.cpp DanhHieu.cpp DarkSpirit.cpp DefaultClassInfo.cpp DevilSquare.cpp DoubleGoer.cpp DropReward.cpp DSProtocol.cpp DucTuong.cpp Duel.cpp Effect.cpp EffectManager.cpp ESProtocol.cpp EventHideAndSeek.cpp EventInventory.cpp EventKillAll.cpp EventPvP.cpp EventQuickly.cpp EventRunAndCatch.cpp EventRussianRoulette.cpp EventStart.cpp EventTvT.cpp ExperienceTable.cpp Filter.cpp FilterRaname.cpp FlyingDragons.cpp Fruit.cpp GameMain.cpp GameMaster.cpp GameServer.cpp Gate.cpp GensSystem.cpp GuardianStatue.cpp Guild.cpp GuildClass.cpp GuildMatching.cpp HackCheck.cpp HackPacketCheck.cpp HackSkillCheck.cpp HackXDameCheck.cpp Helper.cpp HonChienClass.cpp huyhieu.cpp HwidManager.cpp IllusionTemple.cpp ImperialGuardian.cpp InvasionManager.cpp InventoryEquipment.cpp IpManager.cpp Item.cpp ItemBag.cpp ItemBagEx.cpp ItemBagManager.cpp ItemDrop.cpp ItemLevel.cpp ItemManager.cpp ItemMove.cpp ItemOption.cpp ItemOptionRate.cpp ItemStack.cpp ItemValue.cpp ItemValueTrade.cpp JewelMix.cpp JewelOfHarmonyOption.cpp JewelOfHarmonyType.cpp JSProtocol.cpp Kalima.cpp Kanturu.cpp KanturuBattleOfMaya.cpp KanturuBattleOfNightmare.cpp KanturuBattleStanby.cpp KanturuBattleUserMng.cpp KanturuEntranceNPC.cpp KanturuMaya.cpp KanturuMonsterMng.cpp KanturuObjInfo.cpp KanturuStateInfo.cpp KanturuTowerOfRefinement.cpp KanturuUtil.cpp Lee.cpp License.cpp LifeStone.cpp Log.cpp LuckyCoin.cpp LuckyItem.cpp Map.cpp MapItem.cpp MapManager.cpp MapPath.cpp MapServerManager.cpp MasterSkillTree.cpp MemoryAllocator.cpp MemoryAllocatorInfo.cpp MemScript.cpp Mercenary.cpp Message.cpp MiniDump.cpp MiniMap.cpp MiningSystem.cpp Monster.cpp MonsterAI.cpp MonsterAIAgro.cpp MonsterAIAutomata.cpp MonsterAIAutomataInfo.cpp MonsterAIElement.cpp MonsterAIElementInfo.cpp MonsterAIGroup.cpp MonsterAIGroupMember.cpp MonsterAIMovePath.cpp MonsterAIMovePathInfo.cpp MonsterAIRule.cpp MonsterAIRuleInfo.cpp MonsterAIState.cpp MonsterAIUnit.cpp MonsterAIUnitInfo.cpp MonsterAIUtil.cpp MonsterManager.cpp MonsterSetBase.cpp MonsterSkillElement.cpp MonsterSkillElementInfo.cpp MonsterSkillElementOption.cpp MonsterSkillInfo.cpp MonsterSkillManager.cpp MonsterSkillUnit.cpp MonsterSkillUnitInfo.cpp MossMerchant.cpp Move.cpp MoveSummon.cpp MuRummy.cpp MuunSystem.cpp NewCustomFunctions.cpp Notice.cpp NpcTalk.cpp ObjectManager.cpp OfflineMode.cpp PacketManager.cpp Party.cpp PartyMatching.cpp PartySearch.cpp PartySetPass.cpp Path.cpp PcPoint.cpp PentagramSystem.cpp PersonalShop.cpp PremiumDrop.cpp Protect.cpp Protocol.cpp pugixml.cpp Quest.cpp QuestObjective.cpp QuestReward.cpp QuestWorld.cpp QuestWorldObjective.cpp QuestWorldReward.cpp Queue.cpp QueueTimer.cpp Raklion.cpp RaklionBattleOfSelupan.cpp RaklionBattleUser.cpp RaklionBattleUserMng.cpp RaklionObjInfo.cpp RaklionSelupan.cpp RaklionUtil.cpp RamFix.cpp RandomManager.cpp Reconnect.cpp ReiDoMu.cpp ResetTable.cpp RespawnLocation.cpp RewardSystem.cpp RuudTokenSellTemplate.cpp SachThuocTinh.cpp ScheduleManager.cpp SerialCheck.cpp ServerDisplayer.cpp ServerInfo.cpp SetItemOption.cpp SetItemType.cpp Shop.cpp ShopManager.cpp Skill.cpp SkillHitBox.cpp SkillManager.cpp SkyEvent.cpp SocketItemOption.cpp SocketItemType.cpp SocketManager.cpp SocketManagerUdp.cpp StatsAdvance.cpp SummonScroll.cpp TeleportMarlon.cpp ThuMuaDoExc.cpp Trade.cpp TuLuyen.cpp Union.cpp UnionInfo.cpp User.cpp Util.cpp Viewport.cpp Warehouse.cpp ZenDrop.cpp FakeOnline.cpp
+         FakeOnline.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(75): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(76): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(77): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(492): warning C4805: '==' : unsafe mix of type 'BYTE' and type 'bool' in operation
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(668): warning C4018: '>=' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(1132): warning C4390: ';' : empty controlled statement found; is this the intent?
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(1308): warning C4390: ';' : empty controlled statement found; is this the intent?
+         ZenDrop.cpp
+         Warehouse.cpp
+         Viewport.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\viewport.cpp(2342): warning C4390: ';' : empty controlled statement found; is this the intent?
+         Util.cpp
+         User.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\user.cpp(37): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         UnionInfo.cpp
+         Union.cpp
+         TuLuyen.cpp
+         Trade.cpp
+         ThuMuaDoExc.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\thumuadoexc.cpp(598): warning C4552: '<=' : operator has no effect; expected operator with side-effect
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\thumuadoexc.cpp(644): warning C4102: 'Cancel' : unreferenced label
+         TeleportMarlon.cpp
+         SummonScroll.cpp
+         StatsAdvance.cpp
+         SocketManagerUdp.cpp
+         SocketManager.cpp
+         SocketItemType.cpp
+         SocketItemOption.cpp
+         SkyEvent.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(106): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(239): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.h(26): warning C4005: 'MAIN_INVENTORY_NORMAL_SIZE' : macro redefinition
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.h(9) : see previous definition of 'MAIN_INVENTORY_NORMAL_SIZE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(45): warning C4244: '=' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(46): warning C4244: '=' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(413): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(413): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(413): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(413): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(413): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(413): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(413): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(460): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(460): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(476): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(476): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(516): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(546): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(548): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(550): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(552): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(554): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+         SkillManager.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.h(3): warning C4161: #pragma pack(pop...) : more pops than pushes
+         Generating Code...
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.cpp(160): warning C4700: uninitialized local variable 'iLevel' used
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\fakeonline.cpp(214): warning C4700: uninitialized local variable 'path' used
+         Compiling...
+         SkillHitBox.cpp
+         Skill.cpp
+         ShopManager.cpp
+         Shop.cpp
+         SetItemType.cpp
+         SetItemOption.cpp
+         ServerInfo.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.h(3): warning C4161: #pragma pack(pop...) : more pops than pushes
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+         ServerDisplayer.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\serverdisplayer.cpp(316): error C2065: 'GAMESERVER_SEASON' : undeclared identifier
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\serverdisplayer.cpp(316): error C2065: 'GAMESERVER_SEASON' : undeclared identifier
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\serverdisplayer.cpp(316): error C2070: ''unknown-type'': illegal sizeof operand
+         SerialCheck.cpp
+         ScheduleManager.cpp
+         SachThuocTinh.cpp
+         RuudTokenSellTemplate.cpp
+         RewardSystem.cpp
+         RespawnLocation.cpp
+         ResetTable.cpp
+         ReiDoMu.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\reidomu.cpp(594): warning C4553: '==' : operator has no effect; did you intend '='?
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\reidomu.cpp(851): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         Reconnect.cpp
+         RandomManager.cpp
+         RamFix.cpp
+         RaklionUtil.cpp
+         Generating Code...
+         Compiling...
+         RaklionSelupan.cpp
+         RaklionObjInfo.cpp
+         RaklionBattleUserMng.cpp
+         RaklionBattleUser.cpp
+         RaklionBattleOfSelupan.cpp
+         Raklion.cpp
+         QueueTimer.cpp
+         Queue.cpp
+         QuestWorldReward.cpp
+         QuestWorldObjective.cpp
+         QuestWorld.cpp
+         QuestReward.cpp
+         QuestObjective.cpp
+         Quest.cpp
+         pugixml.cpp
+         Protocol.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\protocol.cpp(28): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         Protect.cpp
+         PremiumDrop.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\premiumdrop.cpp(70): warning C4101: 'DropRate' : unreferenced local variable
+         PersonalShop.cpp
+         PentagramSystem.cpp
+         Generating Code...
+         Compiling...
+         PcPoint.cpp
+         Path.cpp
+         PartySetPass.cpp
+         PartySearch.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\partysearch.cpp(100): warning C4805: '==' : unsafe mix of type 'BYTE' and type 'bool' in operation
+         PartyMatching.cpp
+         Party.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\party.cpp(291): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(371) : see declaration of 'sprintf'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\party.cpp(338): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(371) : see declaration of 'sprintf'
+         PacketManager.cpp
+         OfflineMode.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\offlinemode.cpp(800): warning C4805: '==' : unsafe mix of type 'BYTE' and type 'bool' in operation
+         ObjectManager.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\objectmanager.cpp(37): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         NpcTalk.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+         Notice.cpp
+         NewCustomFunctions.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(108): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(146): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(185): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(232): warning C4244: 'argument' : conversion from 'WORD' to 'char', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(273): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(935): warning C4244: '=' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(936): warning C4244: '=' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1233): warning C4482: nonstandard extension used: enum 'eDarkSpiritMode' used in qualified name
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1391): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1424): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1451): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1479): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1644): warning C4244: 'argument' : conversion from 'DWORD' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1672): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1701): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+         MuunSystem.cpp
+         MuRummy.cpp
+         MoveSummon.cpp
+         Move.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+         MossMerchant.cpp
+         MonsterSkillUnitInfo.cpp
+         MonsterSkillUnit.cpp
+         MonsterSkillManager.cpp
+         Generating Code...
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1528): warning C4700: uninitialized local variable 'S6E2' used
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\newcustomfunctions.cpp(1554): warning C4700: uninitialized local variable 'S6E2' used
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\offlinemode.cpp(203): warning C4700: uninitialized local variable 'path' used
+         Compiling...
+         MonsterSkillInfo.cpp
+         MonsterSkillElementOption.cpp
+         MonsterSkillElementInfo.cpp
+         MonsterSkillElement.cpp
+         MonsterSetBase.cpp
+         MonsterManager.cpp
+         MonsterAIUtil.cpp
+         MonsterAIUnitInfo.cpp
+         MonsterAIUnit.cpp
+         MonsterAIState.cpp
+         MonsterAIRuleInfo.cpp
+         MonsterAIRule.cpp
+         MonsterAIMovePathInfo.cpp
+         MonsterAIMovePath.cpp
+         MonsterAIGroupMember.cpp
+         MonsterAIGroup.cpp
+         MonsterAIElementInfo.cpp
+         MonsterAIElement.cpp
+         MonsterAIAutomataInfo.cpp
+         MonsterAIAutomata.cpp
+         Generating Code...
+         Compiling...
+         MonsterAIAgro.cpp
+         MonsterAI.cpp
+         Monster.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+         MiningSystem.cpp
+         MiniMap.cpp
+         MiniDump.cpp
+         Message.cpp
+         Mercenary.cpp
+         MemScript.cpp
+         MemoryAllocatorInfo.cpp
+         MemoryAllocator.cpp
+         MasterSkillTree.cpp
+         MapServerManager.cpp
+         MapPath.cpp
+         MapManager.cpp
+         MapItem.cpp
+         Map.cpp
+         LuckyItem.cpp
+         LuckyCoin.cpp
+         Log.cpp
+         Generating Code...
+         Compiling...
+         LifeStone.cpp
+         License.cpp
+         Lee.cpp
+         KanturuUtil.cpp
+         KanturuTowerOfRefinement.cpp
+         KanturuStateInfo.cpp
+         KanturuObjInfo.cpp
+         KanturuMonsterMng.cpp
+         KanturuMaya.cpp
+         KanturuEntranceNPC.cpp
+         KanturuBattleUserMng.cpp
+         KanturuBattleStanby.cpp
+         KanturuBattleOfNightmare.cpp
+         KanturuBattleOfMaya.cpp
+         Kanturu.cpp
+         Kalima.cpp
+         JSProtocol.cpp
+         JewelOfHarmonyType.cpp
+         JewelOfHarmonyOption.cpp
+         JewelMix.cpp
+         Generating Code...
+         Compiling...
+         ItemValueTrade.cpp
+         ItemValue.cpp
+         ItemStack.cpp
+         ItemOptionRate.cpp
+         ItemOption.cpp
+         ItemMove.cpp
+         ItemManager.cpp
+         ItemLevel.cpp
+         ItemDrop.cpp
+         ItemBagManager.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\itembagmanager.cpp(228): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\itembagmanager.cpp(249): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+         ItemBagEx.cpp
+         ItemBag.cpp
+         Item.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\item.cpp(138): warning C4305: 'return' : truncation from 'int' to 'bool'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\item.cpp(156): warning C4305: 'return' : truncation from 'int' to 'bool'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\item.cpp(166): warning C4305: 'return' : truncation from 'int' to 'bool'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\item.cpp(176): warning C4305: 'return' : truncation from 'int' to 'bool'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\item.cpp(194): warning C4305: 'return' : truncation from 'int' to 'bool'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\item.cpp(204): warning C4305: 'return' : truncation from 'int' to 'bool'
+         IpManager.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ipmanager.cpp(37): warning C4018: '>' : signed/unsigned mismatch
+         InventoryEquipment.cpp
+         InvasionManager.cpp
+         ImperialGuardian.cpp
+         IllusionTemple.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\illusiontemple.cpp(2693): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         HwidManager.cpp
+         huyhieu.cpp
+         Generating Code...
+         Compiling...
+         HonChienClass.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\honchienclass.cpp(360): warning C4018: '>' : signed/unsigned mismatch
+         Helper.cpp
+         HackXDameCheck.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\hackxdamecheck.cpp(151): warning C4244: '=' : conversion from 'double' to 'int', possible loss of data
+         HackSkillCheck.cpp
+         HackPacketCheck.cpp
+         HackCheck.cpp
+         GuildMatching.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\guildmatching.cpp(8): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         GuildClass.cpp
+         Guild.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\guild.cpp(12): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         GuardianStatue.cpp
+         GensSystem.cpp
+         Gate.cpp
+         GameServer.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.h(7): warning C4005: 'MAIN_INVENTORY_NORMAL_SIZE' : macro redefinition
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skyevent.h(9) : see previous definition of 'MAIN_INVENTORY_NORMAL_SIZE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\gameserver.cpp(86): error C2065: 'AUTH_SERVER_TYPE_S8_GAME_SERVER' : undeclared identifier
+         GameMaster.cpp
+         GameMain.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\gamemain.cpp(6): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         Fruit.cpp
+         FlyingDragons.cpp
+         FilterRaname.cpp
+         Filter.cpp
+         ExperienceTable.cpp
+         Generating Code...
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\honchienclass.cpp(428): warning C4700: uninitialized local variable 'pMsg' used
+         Compiling...
+         EventTvT.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\eventtvt.cpp(1086): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         EventStart.cpp
+         EventRussianRoulette.cpp
+         EventRunAndCatch.cpp
+         EventQuickly.cpp
+         EventPvP.cpp
+         EventKillAll.cpp
+         EventInventory.cpp
+         EventHideAndSeek.cpp
+         ESProtocol.cpp
+     1>c1xx : fatal error C1083: Cannot open source file: 'ESProtocol.cpp': No such file or directory
+         EffectManager.cpp
+         Effect.cpp
+         Duel.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\duel.cpp(772): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+         DucTuong.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(36): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(37): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(38): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(39): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(40): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(41): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(44): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(45): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(46): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(48): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(49): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(50): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(53): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(54): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(55): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(58): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(59): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(60): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(63): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(64): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(65): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(68): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(69): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(70): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(73): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(74): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(75): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(78): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(79): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(80): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(83): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(84): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(85): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(88): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(89): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(90): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(116): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(117): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(119): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(120): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(121): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(130): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(131): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(132): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(134): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(135): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(136): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(141): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(142): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(143): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(145): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(146): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(147): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(152): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(153): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(154): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(156): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(157): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(158): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(163): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(164): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(165): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(167): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(168): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(169): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(174): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(175): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(176): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(178): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(179): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(180): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(185): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(186): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(187): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(189): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(190): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(191): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(196): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(197): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(198): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(200): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(201): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(202): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(207): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(208): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(209): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(211): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(212): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(213): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(218): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(219): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(220): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(222): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(223): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(224): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(238): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(239): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(240): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(241): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(242): warning C4129: 'B' : unrecognized character escape sequence
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ductuong.cpp(243): warning C4129: 'B' : unrecognized character escape sequence
+         DSProtocol.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\dsprotocol.cpp(20): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         DropReward.cpp
+         DoubleGoer.cpp
+         DevilSquare.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\devilsquare.cpp(5): warning C4603: '_CRT_SECURE_NO_WARNINGS' : macro is not defined or definition is different after precompiled header use
+                 Add macro to precompiled header instead of defining here
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\devilsquare.cpp(8) : use of precompiled header
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\devilsquare.cpp(1614): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         DefaultClassInfo.cpp
+         DarkSpirit.cpp
+         Generating Code...
+         Compiling...
+         DanhHieu.cpp
+         CustomWingMix.cpp
+         CustomWing.cpp
+         CustomVKR.cpp
+         CustomTop.cpp
+         CustomTinhNang.cpp
+         CustomStore.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customstore.cpp(662): warning C4018: '<' : signed/unsigned mismatch
+         CustomStartSetItemDame.cpp
+         CustomStartItemDame.cpp
+         CustomStartItem.cpp
+         CustomRankUser.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customrankuser.cpp(200): warning C4804: '>=' : unsafe use of type 'bool' in operation
+         CustomRanking.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customranking.cpp(216): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customranking.cpp(223): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customranking.cpp(232): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customranking.cpp(239): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+         CustomQuiz.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customquiz.cpp(436): warning C4996: '_strlwr': This function or variable may be unsafe. Consider using _strlwr_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(164) : see declaration of '_strlwr'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customquiz.cpp(468): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         CustomQuest.cpp
+         CustomPKFree.cpp
+         CustomPick.cpp
+         CustomPet.cpp
+         CustomOnlineLottery.cpp
+         CustomOfflineMode.cpp
+         CustomNpcQuest.cpp
+         Generating Code...
+         Compiling...
+         CustomNpcMove.cpp
+         CustomNpcCommand.cpp
+         CustomNpcCollector.cpp
+         CustomMove.cpp
+         CustomMonsterSkill.cpp
+         CustomMonster.cpp
+         CustomMix.cpp
+         CustomMoveEvent.cpp
+         CustomLuckySpin.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customluckyspin.cpp(147): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customluckyspin.cpp(301): warning C4244: 'argument' : conversion from 'time_t' to 'unsigned int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customluckyspin.cpp(304): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         CustomJewelBank.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customjewelbank.cpp(22): warning C4800: 'UINT' : forcing value to bool 'true' or 'false' (performance warning)
+         CustomJewel.cpp
+         CustomGHRS.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(46): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(48): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(99) : see declaration of 'gmtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(53): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(54): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(99) : see declaration of 'gmtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(73): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(75): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(99) : see declaration of 'gmtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(80): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(81): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(99) : see declaration of 'gmtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(94): warning C4018: '>=' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(108): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(110): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(99) : see declaration of 'gmtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(117): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(118): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(99) : see declaration of 'gmtime'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customghrs.cpp(122): warning C4018: '<' : signed/unsigned mismatch
+         CustomEventTime.cpp
+         CustomEventDrop.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customeventdrop.cpp(437): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         CustomDeathMessage.cpp
+         CustomCuongHoaWing.cpp
+         CustomCommandDescription.cpp
+         CustomCombo.cpp
+         CustomBuyVip.cpp
+         CustomAttack.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customattack.cpp(555): warning C4805: '==' : unsafe mix of type 'int' and type 'bool' in operation
+         Generating Code...
+         Compiling...
+         CustomArena.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customarena.cpp(919): warning C4244: '=' : conversion from 'DWORD' to 'short', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customarena.cpp(938): error C2065: 'EVENT_INVENTORY_SIZE' : undeclared identifier
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customarena.cpp(993): error C2065: 'EVENT_INVENTORY_SIZE' : undeclared identifier
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\customarena.cpp(1004): error C2065: 'EVENT_INVENTORY_SIZE' : undeclared identifier
+         CTCMini.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.cpp(786): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdlib.h(867) : see declaration of 'itoa'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.cpp(1410): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         CSProtocol.cpp
+         CrywolfUtil.cpp
+         CrywolfSync.cpp
+         CrywolfStatue.cpp
+         CrywolfStateTimeInfo.cpp
+         CrywolfObjInfo.cpp
+         CrywolfAltar.cpp
+         Crywolf.cpp
+         CriticalSection.cpp
+         Connection.cpp
+         CommandManager.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\commandmanager.cpp(829): warning C4244: 'initializing' : conversion from 'long' to 'short', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\commandmanager.cpp(2269): warning C4244: 'initializing' : conversion from 'long' to 'short', possible loss of data
+         Command.cpp
+         ComboSkill.cpp
+         ChienTruongCo.cpp
+         ChaosCastle.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\chaoscastle.cpp(1880): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         ChaosBox.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\chaosbox.cpp(873): warning C4101: 'ItemInfo' : unreferenced local variable
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\chaosbox.cpp(916): warning C4101: 'ItemInfo' : unreferenced local variable
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\chaosbox.cpp(1198): warning C4101: 'ItemInfo' : unreferenced local variable
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\chaosbox.cpp(2627): warning C4101: 'ItemInfo' : unreferenced local variable
+         ChangeClass.cpp
+         CCRC32.cpp
+         Generating Code...
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\commandmanager.cpp(4979): warning C4715: 'CCommandManager::CommandSetLevel' : not all control paths return a value
+         Compiling...
+         CastleSiegeWeapon.cpp
+         CastleSiegeSync.cpp
+         CastleSiegeCrownSwitch.cpp
+         CastleSiegeCrown.cpp
+         CastleSiege.cpp
+         CastleDeep.cpp
+         CashShop.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\cashshop.cpp(585): warning C4018: '<' : signed/unsigned mismatch
+         CannonTower.cpp
+         BProtect.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.h(3): warning C4161: #pragma pack(pop...) : more pops than pushes
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(277): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(281): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(285): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(289): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(324): warning C4244: '=' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(325): warning C4244: '=' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(371): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(467): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(471): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(476): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(479): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(557): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(558): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(559): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(560): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(567): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(568): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(569): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(570): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(571): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(572): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(573): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(576): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(577): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(578): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(579): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(580): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(581): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(582): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(583): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(584): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(585): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(586): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(587): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(588): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(589): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(590): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(591): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(592): warning C4305: '=' : truncation from 'double' to 'float'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(593): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(594): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(595): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(596): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(597): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(598): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(599): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(600): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(724): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(756): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(783): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(876): error C2039: 'index' : is not a member of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(242) : see declaration of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(876): error C2039: 'index' : is not a member of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(242) : see declaration of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(877): error C2039: 'skill' : is not a member of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(242) : see declaration of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(877): error C2039: 'skill' : is not a member of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(242) : see declaration of 'PMSG_RAGE_FIGHTER_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(898): error C2039: 'index' : is not a member of 'PMSG_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(193) : see declaration of 'PMSG_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(898): error C2039: 'index' : is not a member of 'PMSG_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(193) : see declaration of 'PMSG_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(899): error C2039: 'skill' : is not a member of 'PMSG_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(193) : see declaration of 'PMSG_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(899): error C2039: 'skill' : is not a member of 'PMSG_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(193) : see declaration of 'PMSG_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(909): error C2039: 'skill' : is not a member of 'PMSG_MULTI_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(162) : see declaration of 'PMSG_MULTI_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(909): error C2039: 'skill' : is not a member of 'PMSG_MULTI_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(162) : see declaration of 'PMSG_MULTI_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(921): error C2039: 'index' : is not a member of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(216) : see declaration of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(921): error C2039: 'index' : is not a member of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(216) : see declaration of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(922): error C2039: 'skill' : is not a member of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(216) : see declaration of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.cpp(922): error C2039: 'skill' : is not a member of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+                 c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\skillmanager.h(216) : see declaration of 'PMSG_DURATION_SKILL_ATTACK_RECV'
+         BotStore.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(106): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(239): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(65): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(87): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(95): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(98): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(101): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(104): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(107): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(110): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(113): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(116): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(119): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(126): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(137): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(149): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(158): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(161): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(166): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(169): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(176): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(190): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(204): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(207): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(210): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(215): warning C4244: '=' : conversion from 'float' to 'short', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(218): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(221): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(224): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(230): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(233): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(239): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(281): warning C4244: 'argument' : conversion from 'WORD' to 'char', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(530): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(595): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstore.cpp(595): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+         BotStatue.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botstatue.cpp(19): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         BotOnline.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(106): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(239): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(43): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(65): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(73): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(76): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(79): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(82): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(85): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(88): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(91): warning C4244: '=' : conversion from 'float' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(97): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(108): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(116): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(125): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(128): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(133): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(136): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(176): warning C4244: 'argument' : conversion from 'WORD' to 'char', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(241): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\string.h(188) : see declaration of 'strncpy'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(305): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botonline.cpp(305): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+         BotBuffer.cpp
+         BotAlchemist.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(106): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\readscript.h(239): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botalchemist.cpp(83): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botalchemist.cpp(272): error C2065: 'MUUN_INVENTORY_SIZE' : undeclared identifier
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botalchemist.cpp(273): error C2065: 'MUUN_INVENTORY_SIZE' : undeclared identifier
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botalchemist.cpp(275): error C2065: 'MUUN_INVENTORY_SIZE' : undeclared identifier
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\botalchemist.cpp(280): error C2065: 'MUUN_INVENTORY_SIZE' : undeclared identifier
+         BossGuild.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bossguild.cpp(27): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         BonusManager.cpp
+         BloodCastle.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bloodcastle.cpp(2345): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         BHonHoan.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bhonhoan.cpp(45): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bhonhoan.cpp(46): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bhonhoan.cpp(90): warning C4172: returning address of local variable or temporary
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bhonhoan.cpp(144): warning C4018: '<' : signed/unsigned mismatch
+         BEventThanMa.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\beventthanma.cpp(221): warning C4172: returning address of local variable or temporary
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\beventthanma.cpp(683): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\beventthanma.cpp(1108): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\time.inl(112) : see declaration of 'localtime'
+         BEventEndLess.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\beventendless.cpp(181): warning C4172: returning address of local variable or temporary
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\beventendless.cpp(875): warning C4244: '=' : conversion from 'DWORD' to 'short', possible loss of data
+         Generating Code...
+         Compiling...
+         BCustomSkinModel.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(84): warning C4172: returning address of local variable or temporary
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(252): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(276): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(355): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(417): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(417): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(421): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bcustomskinmodel.cpp(421): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
+         BCustomEdit.cpp
+         BBuffPhe.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bbuffphe.cpp(17): fatal error C1083: Cannot open include file: 'ESProtocol.h': No such file or directory
+         BattleSoccerManager.cpp
+         BattleSoccer.cpp
+         BattleGround.cpp
+         Attack.cpp
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\bprotect.h(3): warning C4161: #pragma pack(pop...) : more pops than pushes
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4305: 'initializing' : truncation from 'int' to 'const BYTE'
+     1>c:\users\administrator\desktop\src+client+server oke\source\gameserver_up15\gameserver\ctcmini.h(195): warning C4309: 'initializing' : truncation of constant value
+         ArcaBattle.cpp
+         380ItemType.cpp
+         380ItemOption.cpp
+         Math.cpp
+         CCRC32.Cpp
+         Generating Code...
+     1>Done Building Project "C:\Users\Administrator\Desktop\SRC+Client+Server OKE\Source\GameServer_UP15\GameServer\GameServer.vcxproj" (build target(s)) -- FAILED.
+
+Build FAILED.
+
+Time Elapsed 00:01:41.21

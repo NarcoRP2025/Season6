@@ -1,0 +1,90 @@
+﻿Build started 01/05/2021 1:27:46 AM.
+     1>Project "D:\MU Online\1. Takumi12 Update 15\2. Source\GetMainInfo_UP15\GetMainInfo\GetMainInfo.vcxproj" on node 2 (build target(s)).
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(299,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+         Creating directory "..\..\..\3.Tools\MAIN_INFO\".
+     1>InitializeBuildStatus:
+         Creating "Debug\GetMainInfo.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _MBCS /Gm /EHsc /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"StdAfx.h" /Fp"Debug\GetMainInfo.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _MBCS /Gm /EHsc /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\GetMainInfo.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt ..\..\Util\CCRC32.Cpp CustomBuyVip.cpp CustomCloak.cpp CustomCommandInfo.cpp CustomCrossBow.cpp CustomEffectDynamic.cpp CustomEffectRemake.cpp CustomEventTimeText.cpp CustomGloves.cpp CustomItem.cpp CustomItemPosition.cpp CustomJewel.cpp CustomMessage.cpp CustomMonster.cpp CustomNpcName.cpp CustomPet.cpp CustomPetEffect.cpp CustomWIngEffect.cpp CustomWing.cpp Fog.cpp GetMainInfo.cpp InfoLog.cpp ItemManager.cpp ItemValue.cpp MemScript.cpp ModelEffect.cpp SmokeEffect.cpp
+         GetMainInfo.cpp
+         CustomEventTimeText.cpp
+         CustomCommandInfo.cpp
+         CCRC32.Cpp
+         Generating Code...
+         Compiling...
+         CustomMessage.cpp
+         Generating Code...
+         Skipping... (no relevant changes detected)
+         SmokeEffect.cpp
+         ModelEffect.cpp
+         MemScript.cpp
+         ItemValue.cpp
+         ItemManager.cpp
+         InfoLog.cpp
+         Fog.cpp
+         CustomWing.cpp
+         CustomWIngEffect.cpp
+         CustomPetEffect.cpp
+         CustomPet.cpp
+         CustomNpcName.cpp
+         CustomMonster.cpp
+         CustomJewel.cpp
+         CustomItemPosition.cpp
+         CustomGloves.cpp
+         CustomEffectRemake.cpp
+         CustomEffectDynamic.cpp
+         CustomCrossBow.cpp
+         CustomCloak.cpp
+         CustomBuyVip.cpp
+         CustomItem.cpp
+       ResourceCompile:
+         All outputs are up-to-date.
+       ManifestResourceCompile:
+         All outputs are up-to-date.
+       Link:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"..\..\..\3.Tools\MAIN_INFO\GetMainInfo.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Debug\GetMainInfo.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"D:\MU Online\1. Takumi12 Update 15\3.Tools\MAIN_INFO\GetMainInfo.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"..\..\..\3.Tools\MAIN_INFO\GetMainInfo.lib" /MACHINE:X86 Debug\GetMainInfo.res
+         Debug\GetMainInfo.exe.embed.manifest.res
+         Debug\CCRC32.obj
+         Debug\CustomBuyVip.obj
+         Debug\CustomCloak.obj
+         Debug\CustomCommandInfo.obj
+         Debug\CustomCrossBow.obj
+         Debug\CustomEffectDynamic.obj
+         Debug\CustomEffectRemake.obj
+         Debug\CustomEventTimeText.obj
+         Debug\CustomGloves.obj
+         Debug\CustomItem.obj
+         Debug\CustomPetEffect.obj
+         Debug\ItemManager.obj
+         Debug\CustomItemPosition.obj
+         Debug\CustomJewel.obj
+         Debug\CustomMessage.obj
+         Debug\CustomMonster.obj
+         Debug\CustomNpcName.obj
+         Debug\CustomPet.obj
+         Debug\CustomWing.obj
+         Debug\CustomWIngEffect.obj
+         Debug\Fog.obj
+         Debug\GetMainInfo.obj
+         Debug\InfoLog.obj
+         Debug\ItemValue.obj
+         Debug\MemScript.obj
+         Debug\ModelEffect.obj
+         Debug\SmokeEffect.obj
+         Debug\stdafx.obj
+       Manifest:
+         c:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /out:"Debug\GetMainInfo.exe.embed.manifest" /manifest Debug\GetMainInfo.exe.intermediate.manifest
+         All outputs are up-to-date.
+       LinkEmbedManifest:
+         All outputs are up-to-date.
+         GetMainInfo.vcxproj -> D:\MU Online\1. Takumi12 Update 15\2. Source\GetMainInfo_UP15\GetMainInfo\..\..\..\3.Tools\MAIN_INFO\GetMainInfo.exe
+       FinalizeBuildStatus:
+         Deleting file "Debug\GetMainInfo.unsuccessfulbuild".
+         Touching "Debug\GetMainInfo.lastbuildstate".
+     1>Done Building Project "D:\MU Online\1. Takumi12 Update 15\2. Source\GetMainInfo_UP15\GetMainInfo\GetMainInfo.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:01.21

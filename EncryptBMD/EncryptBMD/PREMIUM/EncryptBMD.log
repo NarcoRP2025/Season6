@@ -1,0 +1,42 @@
+﻿Compilación iniciada a las 12/8/2023 12:22:14 a. m..
+     1>Proyecto "C:\Users\ProTecno\Desktop\Source ProTecno Update 10\EncryptBMD\EncryptBMD\EncryptBMD.vcxproj" en el nodo 2 (build destinos).
+       El archivo del proyecto contiene ToolsVersion="12.0". Este conjunto de herramientas falta o es desconocido, en cuyo caso es posible que pueda resolver este problema instalando la versión apropiada de MSBuild. También es posible que, por motivos de directiva, se haya exigido a la compilación que use un valor determinado para ToolsVersion. Se tratará el proyecto como si contuviera ToolsVersion="4.0". Para obtener más información, vea http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(299,5): warning MSB8004: El directorio Output no termina con una barra diagonal final. Esta instancia de compilación agregará la barra diagonal porque es necesaria para que se pueda evaluar correctamente el directorio Output.
+     1>InitializeBuildStatus:
+         Se creará "PREMIUM\EncryptBMD.unsuccessfulbuild" porque se especificó "AlwaysCreate".
+       ClCompile:
+         Todas las salidas están actualizadas.
+         Todas las salidas están actualizadas.
+       ResourceCompile:
+         Todas las salidas están actualizadas.
+       Link:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"..\PREMIUM\EncryptBMD.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"PREMIUM\EncryptBMD.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\ProTecno\Desktop\Source ProTecno Update 10\EncryptBMD\PREMIUM\EncryptBMD.pdb" /SUBSYSTEM:CONSOLE /STACK:"4097152","4097152" /OPT:REF /OPT:ICF /LTCG /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"..\PREMIUM\EncryptBMD.lib" /MACHINE:X86 PREMIUM\EncryptBMD.res
+         PREMIUM\CCRC32.obj
+         PREMIUM\cCPetRenderMesh.obj
+         PREMIUM\CustomEffectDynamic.obj
+         PREMIUM\CustomMonsterGlow.obj
+         PREMIUM\CustomPetEffect.obj
+         PREMIUM\CustomWIngEffect.obj
+         PREMIUM\EncryptBMD.obj
+         PREMIUM\InfoLog.obj
+         PREMIUM\ItemTooltip.obj
+         PREMIUM\JCMeshItemGlow.obj
+         PREMIUM\JCRendernoItemGlow.obj
+         PREMIUM\MemScript.obj
+         PREMIUM\MonsterEffect.obj
+         PREMIUM\MultiSelect.obj
+         PREMIUM\stdafx.obj
+         PREMIUM\tooltipbuff.obj
+         Generando código
+         Generación de código finalizada
+         EncryptBMD.vcxproj -> C:\Users\ProTecno\Desktop\Source ProTecno Update 10\EncryptBMD\EncryptBMD\..\PREMIUM\EncryptBMD.exe
+       Manifest:
+         c:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /outputresource:"..\PREMIUM\EncryptBMD.exe;#1" /manifest PREMIUM\EncryptBMD.exe.intermediate.manifest
+       FinalizeBuildStatus:
+         Se eliminará el archivo "PREMIUM\EncryptBMD.unsuccessfulbuild".
+         Aplicando tarea Touch a "PREMIUM\EncryptBMD.lastbuildstate".
+     1>Compilación del proyecto terminada "C:\Users\ProTecno\Desktop\Source ProTecno Update 10\EncryptBMD\EncryptBMD\EncryptBMD.vcxproj" (build destinos).
+
+Compilación correcta.
+
+Tiempo transcurrido 00:00:02.33

@@ -1,0 +1,1565 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1129,5): warning MSB8027: Dos o más archivos con el mismo nombre de CCRC32.Cpp producirán salidas en la misma ubicación. Esto puede dar lugar a un resultado de compilación incorrecto. Los archivos implicados son ..\..\Util\CCRC32.Cpp, CCRC32.cpp.
+  stdafx.cpp
+  CCRC32.Cpp
+  Math.cpp
+  380ItemOption.cpp
+  380ItemType.cpp
+  ArcaBattle.cpp
+  Attack.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.h(3,9): warning C4161: #pragma pack(pop...): hay más elementos pop que push
+  (compilando archivo de origen "/Attack.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/Attack.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/Attack.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/Attack.cpp")
+  
+  BattleGround.cpp
+  BattleSoccer.cpp
+  BattleSoccerManager.cpp
+  BBuffPhe.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BBuffPhe.cpp(268,20): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BBuffPhe.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BBuffPhe.cpp(332,40): warning C4244: '=': conversión de 'WORD' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BBuffPhe.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BBuffPhe.cpp(333,26): warning C4244: '=': conversión de 'WORD' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BBuffPhe.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BBuffPhe.cpp(510,17): warning C4018: '>=': no coinciden signed/unsigned
+  (compilando archivo de origen "/BBuffPhe.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BBuffPhe.cpp(538,13): warning C4018: '>=': no coinciden signed/unsigned
+  (compilando archivo de origen "/BBuffPhe.cpp")
+  
+  BCustomEdit.cpp
+  BCustomSkinModel.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(252,20): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BCustomSkinModel.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(276,20): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BCustomSkinModel.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(355,21): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BCustomSkinModel.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(417,56): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BCustomSkinModel.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(417,46): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BCustomSkinModel.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(421,56): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BCustomSkinModel.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(421,46): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BCustomSkinModel.cpp")
+  
+  BEventEndLess.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BEventEndLess.cpp(875,22): warning C4244: '=': conversión de 'DWORD' a 'short'; posible pérdida de datos
+  (compilando archivo de origen "/BEventEndLess.cpp")
+  
+  BEventThanMa.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BEventThanMa.cpp(683,19): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BEventThanMa.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BEventThanMa.cpp(1108,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BEventThanMa.cpp")
+  
+  BHonHoan.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BHonHoan.cpp(144,20): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BHonHoan.cpp")
+  
+  BloodCastle.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BloodCastle.cpp(2345,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BloodCastle.cpp")
+  
+  BonusManager.cpp
+  BossGuild.cpp
+  BotAlchemist.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(5,13): warning C4091: 'static ': se ha omitido a la izquierda de 'SMDToken' cuando no hay ninguna variable declarada
+  (compilando archivo de origen "/BotAlchemist.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(106,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BotAlchemist.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(239,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BotAlchemist.cpp")
+  
+  BotBuffer.cpp
+  Compilando...
+  BotOnline.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(5,13): warning C4091: 'static ': se ha omitido a la izquierda de 'SMDToken' cuando no hay ninguna variable declarada
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(106,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(239,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(65,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(73,31): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(76,33): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(82,29): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(85,27): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(88,27): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(91,29): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(97,11): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(108,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(116,14): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(125,15): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(128,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(133,42): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(136,40): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(43,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(79,5): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(176,36): warning C4244: 'argumento': conversión de 'WORD' a 'char'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(305,81): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(305,59): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotOnline.cpp(241,4): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BotOnline.cpp")
+  
+  BotStatue.cpp
+  BotStore.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(5,13): warning C4091: 'static ': se ha omitido a la izquierda de 'SMDToken' cuando no hay ninguna variable declarada
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(106,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(239,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(87,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(95,31): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(98,33): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(101,37): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(110,29): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(113,27): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(116,27): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(119,29): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(126,11): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(137,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(149,14): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(158,15): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(161,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(166,42): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(169,40): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(176,11): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(190,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(204,49): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(207,15): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(210,16): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(215,46): warning C4244: '=': conversión de 'float' a 'short'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(218,44): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(221,45): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(224,46): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(230,44): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(233,44): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(239,49): warning C4244: '=': conversión de 'float' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(65,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(104,5): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(107,5): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(281,36): warning C4244: 'argumento': conversión de 'WORD' a 'char'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(595,83): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(595,61): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BotStore.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.cpp(530,6): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/BotStore.cpp")
+  
+  BProtect.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.h(3,9): warning C4161: #pragma pack(pop...): hay más elementos pop que push
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(275,26): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(281,43): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(285,43): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(289,43): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(324,40): warning C4244: '=': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(325,40): warning C4244: '=': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(371,18): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(467,33): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(471,33): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(476,28): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(479,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(557,17): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(558,17): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(559,16): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(560,16): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(567,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(568,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(569,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(570,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(571,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(572,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(573,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(576,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(577,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(578,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(579,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(580,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(581,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(582,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(583,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(584,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(585,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(586,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(587,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(588,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(589,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(590,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(591,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(592,28): warning C4305: '=': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(593,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(594,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(595,36): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(596,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(597,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(598,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(599,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(600,37): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(724,20): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(756,17): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/BProtect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.cpp(783,19): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/BProtect.cpp")
+  
+  CannonTower.cpp
+  CashShop.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CashShop.cpp(585,48): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/CashShop.cpp")
+  
+  CastleDeep.cpp
+  CastleSiege.cpp
+  CastleSiegeCrown.cpp
+  CastleSiegeCrownSwitch.cpp
+  CastleSiegeSync.cpp
+  CastleSiegeWeapon.cpp
+  CCRC32.cpp
+  ChangeClass.cpp
+  ChaosBox.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ChaosBox.cpp(873,14): warning C4101: 'ItemInfo': variable local sin referencia
+  (compilando archivo de origen "/ChaosBox.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ChaosBox.cpp(916,14): warning C4101: 'ItemInfo': variable local sin referencia
+  (compilando archivo de origen "/ChaosBox.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ChaosBox.cpp(1198,13): warning C4101: 'ItemInfo': variable local sin referencia
+  (compilando archivo de origen "/ChaosBox.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ChaosBox.cpp(2627,13): warning C4101: 'ItemInfo': variable local sin referencia
+  (compilando archivo de origen "/ChaosBox.cpp")
+  
+  ChaosCastle.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ChaosCastle.cpp(1880,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/ChaosCastle.cpp")
+  
+  ChienTruongCo.cpp
+  ComboSkill.cpp
+  Command.cpp
+  CommandManager.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CommandManager.cpp(842,23): warning C4244: 'inicializando': conversión de 'long' a 'short'; posible pérdida de datos
+  (compilando archivo de origen "/CommandManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CommandManager.cpp(2200,23): warning C4244: 'inicializando': conversión de 'long' a 'short'; posible pérdida de datos
+  (compilando archivo de origen "/CommandManager.cpp")
+  
+  Compilando...
+  Connection.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Connection.cpp(47,27): warning C4996: 'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/Connection.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Connection.cpp(51,19): warning C4996: 'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/Connection.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Connection.cpp(69,5): warning C4996: 'WSAAsyncSelect': Use WSAEventSelect() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/Connection.cpp")
+  
+  CriticalSection.cpp
+  Crywolf.cpp
+  CrywolfAltar.cpp
+  CrywolfObjInfo.cpp
+  CrywolfStateTimeInfo.cpp
+  CrywolfStatue.cpp
+  CrywolfSync.cpp
+  CrywolfUtil.cpp
+  CSProtocol.cpp
+  CTCMini.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/CTCMini.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/CTCMini.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/CTCMini.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.cpp(786,3): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/CTCMini.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.cpp(1410,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CTCMini.cpp")
+  
+  CustomArena.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomArena.cpp(919,22): warning C4244: '=': conversión de 'DWORD' a 'short'; posible pérdida de datos
+  (compilando archivo de origen "/CustomArena.cpp")
+  
+  CustomAttack.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomAttack.cpp(555,37): warning C4805: '==': combinación no segura del tipo 'int' y el tipo 'bool' en la operación
+  (compilando archivo de origen "/CustomAttack.cpp")
+  
+  CustomBuyVip.cpp
+  CustomCombo.cpp
+  CustomCommandDescription.cpp
+  CustomCuongHoaWing.cpp
+  CustomDeathMessage.cpp
+  CustomEventDrop.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomEventDrop.cpp(437,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomEventDrop.cpp")
+  
+  CustomEventTime.cpp
+  Compilando...
+  CustomGHRS.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(46,2): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(48,12): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(53,3): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(54,13): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(73,2): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(75,12): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(80,3): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(81,13): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(94,30): warning C4018: '>=': no coinciden signed/unsigned
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(122,43): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(108,2): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(110,12): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(117,3): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomGHRS.cpp(118,13): warning C4996: 'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomGHRS.cpp")
+  
+  CustomJewel.cpp
+  CustomJewelBank.cpp
+  CustomLuckySpin.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomLuckySpin.cpp(147,20): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/CustomLuckySpin.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomLuckySpin.cpp(301,12): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  (compilando archivo de origen "/CustomLuckySpin.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomLuckySpin.cpp(304,2): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomLuckySpin.cpp")
+  
+  CustomMoveEvent.cpp
+  CustomMix.cpp
+  CustomMonster.cpp
+  CustomMonsterSkill.cpp
+  CustomMove.cpp
+  CustomNpcCollector.cpp
+  CustomNpcCommand.cpp
+  CustomNpcMove.cpp
+  CustomNpcQuest.cpp
+  CustomOfflineMode.cpp
+  CustomOnlineLottery.cpp
+  CustomPet.cpp
+  CustomPick.cpp
+  CustomPKFree.cpp
+  CustomQuest.cpp
+  CustomQuiz.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomQuiz.cpp(436,13): warning C4996: '_strlwr': This function or variable may be unsafe. Consider using _strlwr_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomQuiz.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomQuiz.cpp(468,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomQuiz.cpp")
+  
+  Compilando...
+  CustomRanking.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomRanking.cpp(216,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomRanking.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomRanking.cpp(223,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomRanking.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomRanking.cpp(232,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomRanking.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomRanking.cpp(239,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/CustomRanking.cpp")
+  
+  CustomRankUser.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/CustomRankUser.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/CustomRankUser.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/CustomRankUser.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomRankUser.cpp(208,38): warning C4804: '>=': uso no seguro del tipo 'bool' en la operación
+  (compilando archivo de origen "/CustomRankUser.cpp")
+  
+  CustomStartItem.cpp
+  CustomStartItemDame.cpp
+  CustomStartSetItemDame.cpp
+  CustomStore.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CustomStore.cpp(662,47): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/CustomStore.cpp")
+  
+  CustomTinhNang.cpp
+  CustomTop.cpp
+  CustomVKR.cpp
+  CustomWing.cpp
+  CustomWingMix.cpp
+  DanhHieu.cpp
+  DarkSpirit.cpp
+  DefaultClassInfo.cpp
+  DevilSquare.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DevilSquare.cpp(5,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': no se ha definido la macro o la definición es diferente después del uso del encabezado precompilado
+  (compilando archivo de origen "/DevilSquare.cpp")
+      C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DevilSquare.cpp(5,9):
+      Agregar la macro al encabezado precompilado en lugar de definirla aquí
+      C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DevilSquare.cpp(8,1):
+      uso del encabezado precompilado
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DevilSquare.cpp(1614,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/DevilSquare.cpp")
+  
+  DoubleGoer.cpp
+  DropReward.cpp
+  DSProtocol.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DSProtocol.cpp(174,4): warning C4060: la instrucción switch no contiene etiquetas 'case' ni 'default'
+  (compilando archivo de origen "/DSProtocol.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DSProtocol.cpp(260,4): warning C4060: la instrucción switch no contiene etiquetas 'case' ni 'default'
+  (compilando archivo de origen "/DSProtocol.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DSProtocol.cpp(1627,25): warning C4244: 'inicializando': conversión de 'long' a 'short'; posible pérdida de datos
+  (compilando archivo de origen "/DSProtocol.cpp")
+  
+  DucTuong.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(36,65): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(37,71): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(38,59): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(39,59): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(40,63): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(41,63): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(44,67): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(45,79): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(46,93): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(48,69): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(49,71): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(50,67): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(53,69): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(54,71): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(55,67): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(58,70): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(59,72): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(60,68): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(63,71): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(64,73): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(65,69): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(68,71): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(69,73): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(70,69): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(73,72): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(74,74): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(75,70): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(78,71): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(79,73): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(80,69): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(83,70): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(84,72): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(85,68): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(88,70): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(89,72): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(90,68): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(119,56): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(120,60): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(121,61): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(134,50): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(135,52): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(136,48): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(145,51): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(146,53): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(147,49): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(156,52): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(157,54): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(158,50): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(167,53): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(168,55): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(169,51): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(178,53): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(179,55): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(180,51): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(189,54): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(190,56): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(191,52): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(200,53): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(201,55): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(202,51): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(211,52): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(212,54): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(213,50): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(222,51): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(223,53): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(224,49): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(116,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(117,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(130,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(131,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(132,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(141,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(142,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(143,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(152,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(153,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(154,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(163,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(164,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(165,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(174,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(175,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(176,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(185,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(186,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(187,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(196,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(197,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(198,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(207,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(208,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(209,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(218,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(219,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(220,2): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(238,65): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(239,71): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(240,59): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(241,59): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(242,63): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\DucTuong.cpp(243,63): warning C4129: “B”: secuencia de escape de caracteres no reconocida
+  (compilando archivo de origen "/DucTuong.cpp")
+  
+  Duel.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Duel.cpp(772,19): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/Duel.cpp")
+  
+  Compilando...
+  Effect.cpp
+  EffectManager.cpp
+  ESProtocol.cpp
+  EventHideAndSeek.cpp
+  EventInventory.cpp
+  EventKillAll.cpp
+  EventPvP.cpp
+  EventQuickly.cpp
+  EventRunAndCatch.cpp
+  EventRussianRoulette.cpp
+  EventStart.cpp
+  EventTvT.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\EventTvT.cpp(1086,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/EventTvT.cpp")
+  
+  ExperienceTable.cpp
+  Filter.cpp
+  FilterRaname.cpp
+  FlyingDragons.cpp
+  Fruit.cpp
+  GameMain.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.h(3,9): warning C4161: #pragma pack(pop...): hay más elementos pop que push
+  (compilando archivo de origen "/GameMain.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\GameMain.cpp(75,12): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  (compilando archivo de origen "/GameMain.cpp")
+  
+  GameMaster.cpp
+  GameServer.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/GameServer.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/GameServer.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/GameServer.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BotStore.h(7,9): warning C4005: 'MAIN_INVENTORY_NORMAL_SIZE': redefinición de macro
+  (compilando archivo de origen "/GameServer.cpp")
+      C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.h(9,9):
+      vea la definición anterior de “MAIN_INVENTORY_NORMAL_SIZE”
+  
+  Compilando...
+  Gate.cpp
+  GensSystem.cpp
+  GuardianStatue.cpp
+  Guild.cpp
+  GuildClass.cpp
+  GuildMatching.cpp
+  HackCheck.cpp
+  HackPacketCheck.cpp
+  HackSkillCheck.cpp
+  HackXDameCheck.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\HackXDameCheck.cpp(151,51): warning C4244: '=': conversión de 'double' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/HackXDameCheck.cpp")
+  
+  Helper.cpp
+  HonChienClass.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\HonChienClass.cpp(360,47): warning C4018: '>': no coinciden signed/unsigned
+  (compilando archivo de origen "/HonChienClass.cpp")
+  
+  huyhieu.cpp
+  HwidManager.cpp
+  IllusionTemple.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\IllusionTemple.cpp(2693,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/IllusionTemple.cpp")
+  
+  ImperialGuardian.cpp
+  InvasionManager.cpp
+  InventoryEquipment.cpp
+  IpManager.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\IpManager.cpp(37,79): warning C4018: '>': no coinciden signed/unsigned
+  (compilando archivo de origen "/IpManager.cpp")
+  
+  Item.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Item.cpp(138,10): warning C4305: 'return': truncamiento de 'int' a 'bool'
+  (compilando archivo de origen "/Item.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Item.cpp(156,10): warning C4305: 'return': truncamiento de 'int' a 'bool'
+  (compilando archivo de origen "/Item.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Item.cpp(166,10): warning C4305: 'return': truncamiento de 'int' a 'bool'
+  (compilando archivo de origen "/Item.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Item.cpp(176,10): warning C4305: 'return': truncamiento de 'int' a 'bool'
+  (compilando archivo de origen "/Item.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Item.cpp(194,10): warning C4305: 'return': truncamiento de 'int' a 'bool'
+  (compilando archivo de origen "/Item.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Item.cpp(204,10): warning C4305: 'return': truncamiento de 'int' a 'bool'
+  (compilando archivo de origen "/Item.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Item.cpp(1128,26): warning C4334: '<<': el resultado del desplazamiento de 32 bits se convirtió implícitamente en 64 bits (¿quería un desplazamiento de 64 bits?)
+  (compilando archivo de origen "/Item.cpp")
+  
+  Compilando...
+  ItemBag.cpp
+  ItemBagEx.cpp
+  ItemBagManager.cpp
+  ItemDrop.cpp
+  ItemLevel.cpp
+  ItemManager.cpp
+  ItemMove.cpp
+  ItemOption.cpp
+  ItemOptionRate.cpp
+  ItemStack.cpp
+  ItemValue.cpp
+  ItemValueTrade.cpp
+  JewelMix.cpp
+  JewelOfHarmonyOption.cpp
+  JewelOfHarmonyType.cpp
+  JSProtocol.cpp
+  Kalima.cpp
+  Kanturu.cpp
+  KanturuBattleOfMaya.cpp
+  KanturuBattleOfNightmare.cpp
+  Compilando...
+  KanturuBattleStanby.cpp
+  KanturuBattleUserMng.cpp
+  KanturuEntranceNPC.cpp
+  KanturuMaya.cpp
+  KanturuMonsterMng.cpp
+  KanturuObjInfo.cpp
+  KanturuStateInfo.cpp
+  KanturuTowerOfRefinement.cpp
+  KanturuUtil.cpp
+  Lee.cpp
+  License.cpp
+  LifeStone.cpp
+  Log.cpp
+  LuckyCoin.cpp
+  LuckyItem.cpp
+  Map.cpp
+  MapItem.cpp
+  MapManager.cpp
+  MapPath.cpp
+  MapServerManager.cpp
+  Compilando...
+  MasterSkillTree.cpp
+  MemoryAllocator.cpp
+  MemoryAllocatorInfo.cpp
+  MemScript.cpp
+  Mercenary.cpp
+  Message.cpp
+  MiniDump.cpp
+  MiniMap.cpp
+  MiningSystem.cpp
+  MocNap.cpp
+  Monster.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/Monster.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/Monster.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/Monster.cpp")
+  
+  MonsterAI.cpp
+  MonsterAIAgro.cpp
+  MonsterAIAutomata.cpp
+  MonsterAIAutomataInfo.cpp
+  MonsterAIElement.cpp
+  MonsterAIElementInfo.cpp
+  MonsterAIGroup.cpp
+  MonsterAIGroupMember.cpp
+  MonsterAIMovePath.cpp
+  Compilando...
+  MonsterAIMovePathInfo.cpp
+  MonsterAIRule.cpp
+  MonsterAIRuleInfo.cpp
+  MonsterAIState.cpp
+  MonsterAIUnit.cpp
+  MonsterAIUnitInfo.cpp
+  MonsterAIUtil.cpp
+  MonsterManager.cpp
+  MonsterSetBase.cpp
+  MonsterSkillElement.cpp
+  MonsterSkillElementInfo.cpp
+  MonsterSkillElementOption.cpp
+  MonsterSkillInfo.cpp
+  MonsterSkillManager.cpp
+  MonsterSkillUnit.cpp
+  MonsterSkillUnitInfo.cpp
+  MossMerchant.cpp
+  Move.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/Move.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/Move.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/Move.cpp")
+  
+  MoveSummon.cpp
+  MuRummy.cpp
+  Compilando...
+  MuunSystem.cpp
+  NewCustomFunctions.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(108,71): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(146,72): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(185,72): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(232,36): warning C4244: 'argumento': conversión de 'WORD' a 'char'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(273,71): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(935,23): warning C4244: '=': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(936,23): warning C4244: '=': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(1391,22): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(1424,71): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(1451,72): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(1479,72): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(1644,71): warning C4244: 'argumento': conversión de 'DWORD' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(1672,72): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.cpp(1701,72): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/NewCustomFunctions.cpp")
+  
+  Notice.cpp
+  NpcTalk.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/NpcTalk.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/NpcTalk.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/NpcTalk.cpp")
+  
+  ObjectManager.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ObjectManager.cpp(5101,50): warning C4838: la conversión de 'int' en 'unsigned char' requiere una conversión de restricción
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ObjectManager.cpp(5101,82): warning C4838: la conversión de 'int' en 'unsigned char' requiere una conversión de restricción
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ObjectManager.cpp(5101,114): warning C4838: la conversión de 'int' en 'unsigned char' requiere una conversión de restricción
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ObjectManager.cpp(5101,146): warning C4838: la conversión de 'int' en 'unsigned char' requiere una conversión de restricción
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ObjectManager.cpp(5101,178): warning C4838: la conversión de 'int' en 'unsigned char' requiere una conversión de restricción
+  (compilando archivo de origen "/ObjectManager.cpp")
+  
+  OfflineMode.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\OfflineMode.cpp(800,90): warning C4805: '==': combinación no segura del tipo 'BYTE' y el tipo 'bool' en la operación
+  (compilando archivo de origen "/OfflineMode.cpp")
+  
+  PacketManager.cpp
+  Party.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Party.cpp(291,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Party.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Party.cpp(338,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Party.cpp")
+  
+  PartyMatching.cpp
+  PartySearch.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\PartySearch.cpp(100,30): warning C4805: '==': combinación no segura del tipo 'BYTE' y el tipo 'bool' en la operación
+  (compilando archivo de origen "/PartySearch.cpp")
+  
+  PartySetPass.cpp
+  Path.cpp
+  PcPoint.cpp
+  PentagramSystem.cpp
+  PersonalShop.cpp
+  PremiumDrop.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\PremiumDrop.cpp(70,7): warning C4101: 'DropRate': variable local sin referencia
+  (compilando archivo de origen "/PremiumDrop.cpp")
+  
+  Protect.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Protect.cpp(115,27): warning C4996: 'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/Protect.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Protect.cpp(119,19): warning C4996: 'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/Protect.cpp")
+  
+  Protocol.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.h(3,9): warning C4161: #pragma pack(pop...): hay más elementos pop que push
+  (compilando archivo de origen "/Protocol.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/Protocol.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/Protocol.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/Protocol.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Protocol.cpp(177,23): warning C4244: 'inicializando': conversión de 'long' a 'short'; posible pérdida de datos
+  (compilando archivo de origen "/Protocol.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Protocol.cpp(1416,3): warning C4060: la instrucción switch no contiene etiquetas 'case' ni 'default'
+  (compilando archivo de origen "/Protocol.cpp")
+  
+  pugixml.cpp
+  Quest.cpp
+  Compilando...
+  QuestObjective.cpp
+  QuestReward.cpp
+  QuestWorld.cpp
+  QuestWorldObjective.cpp
+  QuestWorldReward.cpp
+  Queue.cpp
+  QueueTimer.cpp
+  Raklion.cpp
+  RaklionBattleOfSelupan.cpp
+  RaklionBattleUser.cpp
+  RaklionBattleUserMng.cpp
+  RaklionObjInfo.cpp
+  RaklionSelupan.cpp
+  RaklionUtil.cpp
+  RamFix.cpp
+  RandomManager.cpp
+  Reconnect.cpp
+  ReiDoMu.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ReiDoMu.cpp(594,25): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
+  (compilando archivo de origen "/ReiDoMu.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ReiDoMu.cpp(851,21): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/ReiDoMu.cpp")
+  
+  ResetTable.cpp
+  RespawnLocation.cpp
+  Compilando...
+  RewardSystem.cpp
+  RuudTokenSellTemplate.cpp
+  SachThuocTinh.cpp
+  ScheduleManager.cpp
+  SerialCheck.cpp
+  ServerDisplayer.cpp
+  ServerInfo.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.h(3,9): warning C4161: #pragma pack(pop...): hay más elementos pop que push
+  (compilando archivo de origen "/ServerInfo.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/ServerInfo.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/ServerInfo.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/ServerInfo.cpp")
+  
+  SetItemOption.cpp
+  SetItemType.cpp
+  Shop.cpp
+  ShopManager.cpp
+  Skill.cpp
+  SkillHitBox.cpp
+  SkillManager.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.h(3,9): warning C4161: #pragma pack(pop...): hay más elementos pop que push
+  (compilando archivo de origen "/SkillManager.cpp")
+  
+  SkyEvent.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(5,13): warning C4091: 'static ': se ha omitido a la izquierda de 'SMDToken' cuando no hay ninguna variable declarada
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(106,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\readscript.h(239,21): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\NewCustomFunctions.h(26,9): warning C4005: 'MAIN_INVENTORY_NORMAL_SIZE': redefinición de macro
+  (compilando archivo de origen "/SkyEvent.cpp")
+      C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.h(9,9):
+      vea la definición anterior de “MAIN_INVENTORY_NORMAL_SIZE”
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(44,23): warning C4244: '=': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(45,23): warning C4244: '=': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(412,30): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(411,26): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(410,115): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(410,88): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(410,57): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(409,73): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(409,57): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(459,72): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(459,56): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(475,71): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(475,55): warning C4244: 'argumento': conversión de 'short' a 'BYTE'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(545,19): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(547,20): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(549,15): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(551,15): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(553,20): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SkyEvent.cpp(515,13): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/SkyEvent.cpp")
+  
+  SocketItemOption.cpp
+  SocketItemType.cpp
+  SocketManager.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SocketManager.cpp(139,21): warning C4996: 'WSASocketA': Use WSASocketW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/SocketManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SocketManager.cpp(726,31): warning C4996: 'inet_ntoa': Use inet_ntop() or InetNtop() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/SocketManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SocketManager.cpp(753,36): warning C4996: 'inet_ntoa': Use inet_ntop() or InetNtop() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/SocketManager.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SocketManager.cpp(770,21): warning C4996: 'inet_ntoa': Use inet_ntop() or InetNtop() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/SocketManager.cpp")
+  
+  SocketManagerUdp.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SocketManagerUdp.cpp(70,39): warning C4996: 'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/SocketManagerUdp.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\SocketManagerUdp.cpp(75,19): warning C4996: 'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  (compilando archivo de origen "/SocketManagerUdp.cpp")
+  
+  StatsAdvance.cpp
+  Compilando...
+  SummonScroll.cpp
+  TeleportMarlon.cpp
+  ThueFlag.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ThueFlag.cpp(158,18): warning C4018: '>=': no coinciden signed/unsigned
+  (compilando archivo de origen "/ThueFlag.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ThueFlag.cpp(221,17): warning C4018: '>=': no coinciden signed/unsigned
+  (compilando archivo de origen "/ThueFlag.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ThueFlag.cpp(274,20): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "/ThueFlag.cpp")
+  
+  ThuMuaDoExc.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ThuMuaDoExc.cpp(598,36): warning C4552: "<=": el resultado de la expresión no se usa
+  (compilando archivo de origen "/ThuMuaDoExc.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\ThuMuaDoExc.cpp(644,1): warning C4102: 'Cancel': etiqueta sin referencia
+  (compilando archivo de origen "/ThuMuaDoExc.cpp")
+  
+  Trade.cpp
+  TuLuyen.cpp
+  Union.cpp
+  UnionInfo.cpp
+  User.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BProtect.h(3,9): warning C4161: #pragma pack(pop...): hay más elementos pop que push
+  (compilando archivo de origen "/User.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/User.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/User.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/User.cpp")
+  
+  Util.cpp
+  Viewport.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4838: la conversión de 'int' en 'const BYTE' requiere una conversión de restricción
+  (compilando archivo de origen "/Viewport.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4305: 'inicializando': truncamiento de 'int' a 'const BYTE'
+  (compilando archivo de origen "/Viewport.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CTCMini.h(195,99): warning C4309: 'inicializando': truncamiento de valor constante
+  (compilando archivo de origen "/Viewport.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\Viewport.cpp(2341,53): warning C4390: ';': se encontró una instrucción controlada vacía; ¿es esa la intención?
+  (compilando archivo de origen "/Viewport.cpp")
+  
+  Warehouse.cpp
+  WindowsQuest.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\WindowsQuest.cpp(140,4): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/WindowsQuest.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\WindowsQuest.cpp(308,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/WindowsQuest.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\WindowsQuest.cpp(437,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/WindowsQuest.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\WindowsQuest.cpp(786,10): warning C4101: 'text': variable local sin referencia
+  (compilando archivo de origen "/WindowsQuest.cpp")
+  
+  ZenDrop.cpp
+  FakeOnline.cpp
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\FakeOnline.cpp(75,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/FakeOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\FakeOnline.cpp(76,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/FakeOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\FakeOnline.cpp(77,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/FakeOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\FakeOnline.cpp(492,90): warning C4805: '==': combinación no segura del tipo 'BYTE' y el tipo 'bool' en la operación
+  (compilando archivo de origen "/FakeOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\FakeOnline.cpp(668,75): warning C4018: '>=': no coinciden signed/unsigned
+  (compilando archivo de origen "/FakeOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\FakeOnline.cpp(1131,83): warning C4390: ';': se encontró una instrucción controlada vacía; ¿es esa la intención?
+  (compilando archivo de origen "/FakeOnline.cpp")
+  
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\FakeOnline.cpp(1307,83): warning C4390: ';': se encontró una instrucción controlada vacía; ¿es esa la intención?
+  (compilando archivo de origen "/FakeOnline.cpp")
+  
+Release\GameServer_EX603CS\CCRC32.obj : warning LNK4042: objeto especificado más de una vez; omitidos los sobrantes
+  Generando código
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BHonHoan.cpp(90): warning C4172: dirección de devolución de variable local o temporal : Error
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BEventEndLess.cpp(181): warning C4172: dirección de devolución de variable local o temporal : Error
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BEventThanMa.cpp(221): warning C4172: dirección de devolución de variable local o temporal : Error
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\BCustomSkinModel.cpp(84): warning C4172: dirección de devolución de variable local o temporal : Error
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\HonChienClass.cpp(428): warning C4700: se utilizó la variable local 'pMsg' sin inicializar
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\CommandManager.cpp(4872): warning C4715: 'CCommandManager::CommandSetLevel': no todas las rutas de acceso de control devuelven un valor
+C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\GameServer\User.cpp(3197): warning C4715: 'gObjMoveGate': no todas las rutas de acceso de control devuelven un valor
+  All 16869 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Generación de código finalizada
+  GameServer.vcxproj -> C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GameServer\Release\GameServer_EX603CS\GameServerCS.exe

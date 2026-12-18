@@ -1,0 +1,38 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: El directorio Output no termina con una barra diagonal final. Esta instancia de compilación agregará la barra diagonal porque es necesaria para que se pueda evaluar correctamente el directorio Output.
+  stdafx.cpp
+  CCRC32.Cpp
+  CustomBuyVip.cpp
+  CustomCloak.cpp
+  CustomCommandInfo.cpp
+  CustomCrossBow.cpp
+  CustomEffectDynamic.cpp
+  CustomEffectRemake.cpp
+  CustomEventBoss.cpp
+  CustomEventTimeText.cpp
+  CustomGloves.cpp
+  CustomItem.cpp
+  CustomPetEffect.cpp
+  ItemManager.cpp
+  CustomItemPosition.cpp
+  CustomJewel.cpp
+  CustomMessage.cpp
+  CustomMonster.cpp
+  CustomNpcName.cpp
+  CustomPet.cpp
+  CustomWing.cpp
+  Compilando...
+  CustomWIngEffect.cpp
+  Fog.cpp
+  GetMainInfo.cpp
+  InfoLog.cpp
+  ItemValue.cpp
+  MemScript.cpp
+  ModelEffect.cpp
+  pugixml.cpp
+  SmokeEffect.cpp
+  UIMapName.cpp
+  Generando código
+  Previous IPDB not found, fall back to full compilation.
+  All 941 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Generación de código finalizada
+  GetMainInfo.vcxproj -> C:\Users\NarcoRP\Desktop\Source ProTecno Update 10.3\GetMainInfo\Release\GetMainInfo-Free.exe

@@ -1,0 +1,633 @@
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameservercs.pch
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\stdafx.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\vc100.pdb
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botbuffer.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botalchemist.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bossguild.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bonusmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bloodcastle.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bhonhoan.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\beventthanma.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\beventendless.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bcustomskinmodel.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bcustomedit.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bbuffphe.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\battlesoccermanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\battlesoccer.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\battleground.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\attack.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\arcabattle.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\380itemtype.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\380itemoption.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\math.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ccrc32.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\commandmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\command.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\comboskill.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\chientruongco.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\chaoscastle.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\chaosbox.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\changeclass.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegeweapon.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegesync.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegecrownswitch.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegecrown.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiege.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castledeep.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\cashshop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\cannontower.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bprotect.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botstore.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botstatue.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botonline.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customeventtime.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customeventdrop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customdeathmessage.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customcuonghoawing.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customcommanddescription.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customcombo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custombuyvip.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customattack.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customarena.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ctcmini.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\csprotocol.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfutil.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfsync.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfstatue.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfstatetimeinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfobjinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfaltar.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolf.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\criticalsection.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\connection.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customquiz.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customquest.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custompkfree.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custompick.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custompet.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customonlinelottery.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customofflinemode.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpcquest.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpcmove.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpccommand.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpccollector.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommove.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommonsterskill.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommonster.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommix.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommoveevent.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customluckyspin.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customjewelbank.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customjewel.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customghrs.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\duel.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ductuong.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\dsprotocol.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\dropreward.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\doublegoer.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\devilsquare.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\defaultclassinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\darkspirit.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\danhhieu.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customwingmix.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customwing.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customvkr.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customtop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customtinhnang.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstore.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstartsetitemdame.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstartitemdame.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstartitem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customrankuser.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customranking.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gamemaster.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gamemain.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\fruit.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\flyingdragons.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\filterraname.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\filter.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\experiencetable.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventtvt.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventstart.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventrussianroulette.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventrunandcatch.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventquickly.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventpvp.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventkillall.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventinventory.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventhideandseek.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\esprotocol.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\effectmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\effect.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\item.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ipmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\inventoryequipment.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\invasionmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\imperialguardian.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\illusiontemple.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hwidmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\huyhieu.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\honchienclass.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\helper.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackxdamecheck.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackskillcheck.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackpacketcheck.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackcheck.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guildmatching.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guildclass.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guild.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guardianstatue.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\genssystem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gate.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattleofnightmare.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattleofmaya.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturu.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kalima.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jsprotocol.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jewelofharmonytype.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jewelofharmonyoption.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jewelmix.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemvaluetrade.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemvalue.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemstack.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemoptionrate.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemoption.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemmove.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemlevel.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemdrop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itembagmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itembagex.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itembag.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mapservermanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mappath.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mapmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mapitem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\map.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\luckyitem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\luckycoin.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\log.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\lifestone.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\license.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\lee.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturuutil.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturutowerofrefinement.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturustateinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturuobjinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturumonstermng.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturumaya.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturuentrancenpc.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattleusermng.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattlestanby.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraimovepath.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraigroupmember.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraigroup.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraielementinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraielement.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiautomatainfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiautomata.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiagro.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterai.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monster.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mocnap.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\miningsystem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\minimap.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\minidump.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\message.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mercenary.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\memscript.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\memoryallocatorinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\memoryallocator.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\masterskilltree.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\murummy.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\movesummon.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\move.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mossmerchant.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillunitinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillunit.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillelementoption.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillelementinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillelement.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monstersetbase.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monstermanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiutil.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiunitinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiunit.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraistate.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterairuleinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterairule.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraimovepathinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\quest.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\pugixml.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\protocol.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\protect.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\premiumdrop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\personalshop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\pentagramsystem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\pcpoint.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\path.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\partysetpass.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\partysearch.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\partymatching.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\party.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\packetmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\offlinemode.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\objectmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\npctalk.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\notice.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\newcustomfunctions.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\muunsystem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\respawnlocation.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\resettable.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\reidomu.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\reconnect.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\randommanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ramfix.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionutil.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionselupan.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionobjinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionbattleusermng.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionbattleuser.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionbattleofselupan.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklion.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\queuetimer.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\queue.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questworldreward.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questworldobjective.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questworld.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questreward.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questobjective.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\statsadvance.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketmanagerudp.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketitemtype.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketitemoption.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skyevent.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skillmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skillhitbox.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skill.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\shopmanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\shop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\setitemtype.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\setitemoption.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\serverinfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\serverdisplayer.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\serialcheck.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\schedulemanager.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\sachthuoctinh.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ruudtokenselltemplate.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\rewardsystem.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\fakeonline.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\zendrop.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\windowsquest.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\warehouse.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\viewport.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\util.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\user.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\unioninfo.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\union.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\tuluyen.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\trade.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\thumuadoexc.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\thueflag.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\teleportmarlon.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\summonscroll.obj
+e:\muserver e source protecno\source protecno update 10.3\gameserver\release\gameserver_ex603cs\gameservercs.lib
+e:\muserver e source protecno\source protecno update 10.3\gameserver\release\gameserver_ex603cs\gameservercs.exp
+e:\muserver e source protecno\source protecno update 10.3\gameserver\release\gameserver_ex603cs\gameservercs.exe
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameservercs.exe.intermediate.manifest
+e:\muserver e source protecno\source protecno update 10.3\gameserver\release\gameserver_ex603cs\gameservercs.pdb
+e:\muserver e source protecno\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.res
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameservercs.pch
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\vc143.pdb
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\stdafx.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botbuffer.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botalchemist.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bossguild.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bonusmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bloodcastle.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bhonhoan.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\beventthanma.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\beventendless.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bcustomskinmodel.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bcustomedit.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bbuffphe.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\battlesoccermanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\battlesoccer.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\battleground.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\attack.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\arcabattle.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\380itemtype.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\380itemoption.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\math.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ccrc32.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\commandmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\command.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\comboskill.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\chientruongco.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\chaoscastle.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\chaosbox.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\changeclass.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegeweapon.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegesync.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegecrownswitch.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiegecrown.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castlesiege.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\castledeep.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\cashshop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\cannontower.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\bprotect.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botstore.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botstatue.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\botonline.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customeventtime.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customeventdrop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customdeathmessage.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customcuonghoawing.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customcommanddescription.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customcombo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custombuyvip.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customattack.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customarena.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ctcmini.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\csprotocol.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfutil.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfsync.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfstatue.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfstatetimeinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfobjinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolfaltar.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\crywolf.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\criticalsection.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\connection.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customquiz.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customquest.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custompkfree.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custompick.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custompet.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customonlinelottery.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customofflinemode.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpcquest.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpcmove.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpccommand.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customnpccollector.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommove.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommonsterskill.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommonster.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommix.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\custommoveevent.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customluckyspin.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customjewelbank.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customjewel.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customghrs.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\duel.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ductuong.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\dsprotocol.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\dropreward.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\doublegoer.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\devilsquare.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\defaultclassinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\darkspirit.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\danhhieu.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customwingmix.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customwing.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customvkr.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customtop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customtinhnang.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstore.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstartsetitemdame.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstartitemdame.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customstartitem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customrankuser.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\customranking.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gamemaster.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gamemain.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\fruit.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\flyingdragons.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\filterraname.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\filter.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\experiencetable.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventtvt.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventstart.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventrussianroulette.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventrunandcatch.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventquickly.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventpvp.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventkillall.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventinventory.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\eventhideandseek.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\esprotocol.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\effectmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\effect.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\item.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ipmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\inventoryequipment.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\invasionmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\imperialguardian.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\illusiontemple.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hwidmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\huyhieu.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\honchienclass.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\helper.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackxdamecheck.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackskillcheck.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackpacketcheck.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\hackcheck.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guildmatching.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guildclass.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guild.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\guardianstatue.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\genssystem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gate.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattleofnightmare.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattleofmaya.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturu.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kalima.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jsprotocol.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jewelofharmonytype.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jewelofharmonyoption.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\jewelmix.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemvaluetrade.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemvalue.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemstack.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemoptionrate.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemoption.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemmove.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemlevel.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itemdrop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itembagmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itembagex.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\itembag.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mapservermanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mappath.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mapmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mapitem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\map.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\luckyitem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\luckycoin.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\log.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\lifestone.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\license.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\lee.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturuutil.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturutowerofrefinement.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturustateinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturuobjinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturumonstermng.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturumaya.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturuentrancenpc.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattleusermng.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\kanturubattlestanby.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraimovepath.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraigroupmember.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraigroup.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraielementinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraielement.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiautomatainfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiautomata.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiagro.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterai.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monster.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mocnap.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\miningsystem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\minimap.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\minidump.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\message.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mercenary.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\memscript.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\memoryallocatorinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\memoryallocator.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\masterskilltree.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\murummy.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\movesummon.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\move.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mossmerchant.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillunitinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillunit.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillelementoption.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillelementinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterskillelement.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monstersetbase.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monstermanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiutil.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiunitinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraiunit.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraistate.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterairuleinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsterairule.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\monsteraimovepathinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\quest.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\pugixml.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\protocol.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\protect.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\premiumdrop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\personalshop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\pentagramsystem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\pcpoint.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\path.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\partysetpass.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\partysearch.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\partymatching.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\party.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\packetmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\offlinemode.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\objectmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\npctalk.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\notice.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\newcustomfunctions.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\muunsystem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\respawnlocation.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\resettable.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\reidomu.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\reconnect.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\randommanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ramfix.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionutil.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionselupan.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionobjinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionbattleusermng.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionbattleuser.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklionbattleofselupan.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\raklion.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\queuetimer.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\queue.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questworldreward.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questworldobjective.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questworld.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questreward.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\questobjective.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\statsadvance.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketmanagerudp.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketitemtype.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\socketitemoption.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skyevent.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skillmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skillhitbox.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\skill.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\shopmanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\shop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\setitemtype.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\setitemoption.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\serverinfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\serverdisplayer.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\serialcheck.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\schedulemanager.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\sachthuoctinh.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\ruudtokenselltemplate.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\rewardsystem.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\fakeonline.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\zendrop.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\windowsquest.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\warehouse.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\viewport.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\util.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\user.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\unioninfo.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\union.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\tuluyen.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\trade.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\thumuadoexc.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\thueflag.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\teleportmarlon.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\summonscroll.obj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\release\gameserver_ex603cs\gameservercs.exe
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\release\gameserver_ex603cs\gameservercs.pdb
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.res
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameservercs.ipdb
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameservercs.iobj
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\cl.command.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\cl.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\cl.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\link-cvtres.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\link-cvtres.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\link.command.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\link.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\link.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mt.command.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mt.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\mt.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\rc.command.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\rc.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\rc.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameservercs.exe.intermediate.manifest
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\vc100.pdb
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\cl.command.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\cl.items.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\cl.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\cl.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\link.command.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\link.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\link.secondary.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\link.write.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\rc.command.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\rc.read.1.tlog
+c:\users\narcorp\desktop\source protecno update 10.3\gameserver\gameserver\release\gameserver_ex603cs\gameserver.tlog\rc.write.1.tlog

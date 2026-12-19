@@ -39,7 +39,7 @@
 #include "ChangeClass.h"
 #include "SItemOption.h"
 #include "CustomJewelBank.h"
-#include "EmojiSystem.h"
+
 #include "MiniMap.h"
 #include "WindowsStruct.h"
 #include "MocNap.h"
@@ -119,10 +119,6 @@ void Interface::RenderObjectSystem()
 		gInterface.mEndLessEvenInfoClear();
 #endif
 
-	if(gProtect.m_MainInfo.EmojiSystem == 1)
-	{
-	gEmojis.AddTextures();
-	}
 
 	gHuyHieuCuongHoa.BinObeject();
 
@@ -9483,10 +9479,6 @@ void Interface::LoadImageSauKhiVaoGame()
 {
 	if (!gInterface.ChoLoadImage) return;
 
-	if(gProtect.m_MainInfo.EmojiSystem == 1)
-	{
-	gEmojis.LoadImages();
-	}
 
 #if(DANH_HIEU_NEW == 1)
 	pLoadImage("Custom\\DanhHieu\\Main.tga", 0x0899, 0x2601, 0x2901, 1, 0);

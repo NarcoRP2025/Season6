@@ -139,7 +139,7 @@
     <ClInclude Include="CustomVKR.h" />
     <ClInclude Include="DanhHieu.h" />
     <ClInclude Include="DrawRenderTipTex.h" />
-    <ClInclude Include="EmojiSystem.h" />
+
     <ClInclude Include="Extras.h" />
     <ClInclude Include="FixWindowMode.h" />
     <ClInclude Include="Font.h" />
@@ -308,7 +308,7 @@
     <ClCompile Include="CustomVKR.cpp" />
     <ClCompile Include="DanhHieu.cpp" />
     <ClCompile Include="DrawRenderTipTex.cpp" />
-    <ClCompile Include="EmojiSystem.cpp" />
+
     <ClCompile Include="Extras.cpp" />
     <ClCompile Include="FixWindowMode.cpp" />
     <ClCompile Include="Font.cpp" />
